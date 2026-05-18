@@ -39,12 +39,12 @@ $BASE_IMG = "../uploads/productos/";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JATELE | Tienda de tecnología</title>
+    <title>JATELE | Tienda de celulares</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
 
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/Mejorastyle.css?v=5">
 </head>
 
 <body>
@@ -53,7 +53,7 @@ $BASE_IMG = "../uploads/productos/";
     <div class="container container-soft navbar-custom-wrap">
 
         <a class="navbar-brand" href="index.php">
-            <img src="img/tecno2.png" alt="JATELE" class="logo-navbar">
+            <img src="img/tecno2.png" alt="CELLULARCOPIA" class="logo-navbar">
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -69,7 +69,7 @@ $BASE_IMG = "../uploads/productos/";
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#productos">Productos</a>
+                    <a class="nav-link" href="#productos">Celulares</a>
                 </li>
 
                 <li class="nav-item">
@@ -122,7 +122,7 @@ $BASE_IMG = "../uploads/productos/";
                 <?php endif; ?>
 
                 <a href="#productos" class="btn btn-tech-primary">
-                    Ver productos
+                    Ver celulares
                 </a>
 
             </div>
@@ -137,20 +137,20 @@ $BASE_IMG = "../uploads/productos/";
 
             <div class="col-lg-6">
                 <div class="hero-copy">
-                    <span class="hero-badge">JATELE Tecnología</span>
+                    <span class="hero-badge">JATELE</span>
 
                     <h1>
-                        Lo mejor en tecnología para estudiar, trabajar y crear.
+                        El celular que <em>necesitas,</em> al mejor precio.
                     </h1>
 
                     <p>
-                        Encuentra laptops, celulares, audífonos, accesorios, periféricos y equipos tecnológicos
-                        con atención confiable y asesoría personalizada.
+                        Encuentra los últimos smartphones, accesorios y componentes
+                        con asesoría personalizada y atención confiable en Pucallpa.
                     </p>
 
                     <div class="hero-actions">
                         <a href="#productos" class="btn btn-tech-primary btn-lg-tech">
-                            Explorar productos
+                            Ver celulares
                         </a>
 
                         <a href="#beneficios" class="btn btn-tech-outline btn-lg-tech">
@@ -171,7 +171,7 @@ $BASE_IMG = "../uploads/productos/";
 
                         <div>
                             <strong>+50</strong>
-                            <span>Productos tecnológicos</span>
+                            <span>Modelos disponibles</span>
                         </div>
                     </div>
                 </div>
@@ -180,7 +180,7 @@ $BASE_IMG = "../uploads/productos/";
             <div class="col-lg-6">
                 <div class="hero-image-card">
                     <div class="hero-glow"></div>
-                    <img src="img/tecno1.webp" alt="Productos tecnológicos JATELE" class="hero-image">
+                    <img src="img/tecno1.webp" alt="Celulares CELLULARCOPIA" class="hero-image">
                 </div>
             </div>
 
@@ -190,14 +190,14 @@ $BASE_IMG = "../uploads/productos/";
 
 <section class="logos-strip">
     <div class="container container-soft">
-        <p class="logos-label">Marcas y categorías tecnológicas</p>
+        <p class="logos-label">Marcas disponibles</p>
 
         <div class="logos-row">
-            <div class="logo-item">Laptops</div>
-            <div class="logo-item">Celulares</div>
-            <div class="logo-item">Audífonos</div>
-            <div class="logo-item">Periféricos</div>
-            <div class="logo-item">Accesorios</div>
+            <div class="logo-item">Samsung</div>
+            <div class="logo-item">Apple</div>
+            <div class="logo-item">Xiaomi</div>
+            <div class="logo-item">OPPO</div>
+            <div class="logo-item">Motorola</div>
         </div>
     </div>
 </section>
@@ -206,31 +206,31 @@ $BASE_IMG = "../uploads/productos/";
     <div class="container container-soft">
 
         <div class="section-minihead">
-            <span>Compra inteligente</span>
+            <span>¿Por qué elegirnos?</span>
         </div>
 
         <div class="section-head-main">
-            <h2>Beneficios de comprar en JATELE</h2>
+            <h2>Beneficios de comprar en JATELECELL</h2>
             <p>
-                Tecnología moderna, buena atención y productos pensados para tus necesidades diarias.
+                Smartphones modernos, buena atención y productos pensados para tu día a día.
             </p>
         </div>
 
         <div class="features-grid">
 
             <div class="feature-card">
-                <div class="feature-icon">💻</div>
-                <h3>Equipos modernos</h3>
+                <div class="feature-icon">📱</div>
+                <h3>Últimos modelos</h3>
                 <p>
-                    Laptops, computadoras y accesorios ideales para estudio, trabajo, diseño o entretenimiento.
+                    Smartphones de las mejores marcas: Samsung, Apple, Xiaomi, OPPO, Motorola y más.
                 </p>
             </div>
 
             <div class="feature-card">
-                <div class="feature-icon">📱</div>
-                <h3>Variedad tecnológica</h3>
+                <div class="feature-icon">🎧</div>
+                <h3>Accesorios y componentes</h3>
                 <p>
-                    Celulares, audífonos, teclados, mouse, monitores y más artículos para tu día a día.
+                    Audífonos, cargadores, cases, protectores y repuestos para tu celular.
                 </p>
             </div>
 
@@ -238,7 +238,7 @@ $BASE_IMG = "../uploads/productos/";
                 <div class="feature-icon">🛡️</div>
                 <h3>Compra segura</h3>
                 <p>
-                    Atención clara, productos verificados y soporte para que compres con mayor confianza.
+                    Productos verificados, atención clara y soporte para que compres con confianza.
                 </p>
             </div>
 
@@ -246,7 +246,7 @@ $BASE_IMG = "../uploads/productos/";
                 <div class="feature-icon">⚡</div>
                 <h3>Respuesta rápida</h3>
                 <p>
-                    Consulta disponibilidad, precios y características antes de tomar una decisión.
+                    Consulta disponibilidad, precios y garantía antes de tomar una decisión.
                 </p>
             </div>
 
@@ -258,11 +258,11 @@ $BASE_IMG = "../uploads/productos/";
     <div class="container container-soft">
         <div class="wide-banner">
             <div class="banner-content">
-                <span>Ofertas tecnológicas</span>
-                <h2>Renueva tus equipos con productos modernos y confiables.</h2>
+                <span>Ofertas en celulares</span>
+                <h2>Renueva tu celular con los mejores modelos del mercado.</h2>
                 <p>
-                    En JATELE encuentras artículos tecnológicos para mejorar tu productividad,
-                    comunicación y entretenimiento.
+                    En CELLULARCOPIA encuentras smartphones modernos, accesorios y componentes
+                    para mantenerte conectado siempre.
                 </p>
                 <a href="#productos" class="btn btn-tech-light">
                     Ver catálogo
@@ -281,9 +281,9 @@ $BASE_IMG = "../uploads/productos/";
 
         <div class="section-head-main d-flex justify-content-between align-items-end gap-3 flex-wrap">
             <div>
-                <h2>Productos destacados</h2>
+                <h2>Celulares destacados</h2>
                 <p>
-                    Estos son algunos productos registrados en el sistema.
+                    Estos son algunos modelos disponibles en nuestra tienda.
                 </p>
             </div>
 
@@ -299,8 +299,8 @@ $BASE_IMG = "../uploads/productos/";
                 <?php foreach ($productos_destacados as $producto): ?>
 
                     <?php
-                    $nombre = htmlspecialchars($producto["nombre_producto"] ?? "Producto tecnológico");
-                    $marca = htmlspecialchars($producto["marca"] ?? "Marca no especificada");
+                    $nombre = htmlspecialchars($producto["nombre_producto"] ?? "Celular");
+                    $marca  = htmlspecialchars($producto["marca"] ?? "Marca no especificada");
                     $modelo = htmlspecialchars($producto["modelo"] ?? "Modelo no especificado");
                     $precio = $producto["precio_dia"] ?? 0;
                     $imagen = !empty($producto["imagen"])
@@ -315,7 +315,7 @@ $BASE_IMG = "../uploads/productos/";
                         </div>
 
                         <div class="product-body">
-                            <span class="product-category">Tecnología</span>
+                            <span class="product-category">Smartphone</span>
 
                             <h3><?= $nombre ?></h3>
 
@@ -324,12 +324,12 @@ $BASE_IMG = "../uploads/productos/";
                             </p>
 
                             <div class="product-info">
-                                <span>Disponible para consulta</span>
+                                <span>Disponible</span>
                                 <strong>S/ <?= number_format((float)$precio, 2) ?></strong>
                             </div>
 
                             <a href="Productos.php" class="btn btn-tech-primary w-100">
-                                Consultar producto
+                                Ver detalle
                             </a>
                         </div>
 
@@ -342,9 +342,9 @@ $BASE_IMG = "../uploads/productos/";
         <?php else: ?>
 
             <div class="empty-box">
-                <h3>No hay productos registrados todavía</h3>
+                <h3>No hay celulares registrados todavía</h3>
                 <p>
-                    Cuando registres productos en tu sistema, aparecerán automáticamente en esta sección.
+                    Cuando registres productos en tu sistema, aparecerán automáticamente aquí.
                 </p>
             </div>
 
@@ -362,43 +362,43 @@ $BASE_IMG = "../uploads/productos/";
                 <div class="steps-copy">
                     <span class="hero-badge">Proceso de compra</span>
 
-                    <h2>Cómo comprar en JATELE</h2>
+                    <h2>Cómo comprar en CELLULARCOPIA</h2>
 
                     <p>
-                        Compra productos tecnológicos de forma sencilla, segura y con asesoría personalizada.
+                        Adquiere tu celular de forma sencilla, segura y con asesoría en cada paso.
                     </p>
 
                     <ul class="steps-list">
                         <li>
                             <span>01</span>
-                            Explora los productos disponibles en nuestra tienda.
+                            Explora los celulares y accesorios disponibles en nuestra tienda.
                         </li>
 
                         <li>
                             <span>02</span>
-                            Selecciona el equipo o accesorio que necesitas.
+                            Selecciona el modelo que se adapta a tus necesidades y presupuesto.
                         </li>
 
                         <li>
                             <span>03</span>
-                            Consulta precio, disponibilidad y garantía.
+                            Consulta precio, disponibilidad y garantía con nuestro equipo.
                         </li>
 
                         <li>
                             <span>04</span>
-                            Coordina tu compra, pago y entrega con nuestro equipo.
+                            Coordina tu compra, forma de pago y entrega o recojo en tienda.
                         </li>
                     </ul>
 
                     <a href="#productos" class="btn btn-tech-primary">
-                        Ver productos
+                        Ver celulares
                     </a>
                 </div>
             </div>
 
             <div class="col-lg-6">
                 <div class="steps-image-box">
-                    <img src="img/tecno2.png" alt="JATELE tienda tecnológica" class="steps-image">
+                    <img src="img/tecno2.png" alt="CELLULARCOPIA tienda de celulares" class="steps-image">
                 </div>
             </div>
 
@@ -413,11 +413,11 @@ $BASE_IMG = "../uploads/productos/";
         <div class="footer-grid">
 
             <div>
-                <img src="img/tecno2.png" alt="JATELE" class="footer-logo">
+                <img src="img/tecno2.png" alt="CELLULARCOPIA" class="footer-logo">
 
                 <p class="footer-text">
-                    JATELE es una tienda de tecnología enfocada en ofrecer productos modernos,
-                    confiables y accesibles.
+                    CELLULARCOPIA es una tienda especializada en celulares y accesorios
+                    con atención personalizada en Pucallpa, Perú.
                 </p>
             </div>
 
@@ -426,25 +426,25 @@ $BASE_IMG = "../uploads/productos/";
                 <ul>
                     <li><a href="index.php">Inicio</a></li>
                     <li><a href="#beneficios">Beneficios</a></li>
-                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#productos">Celulares</a></li>
                     <li><a href="#como-comprar">Cómo comprar</a></li>
                 </ul>
             </div>
 
             <div>
-                <h4>Categorías</h4>
+                <h4>Marcas</h4>
                 <ul>
-                    <li><a href="Productos.php">Laptops</a></li>
-                    <li><a href="Productos.php">Celulares</a></li>
-                    <li><a href="Productos.php">Accesorios</a></li>
-                    <li><a href="Productos.php">Periféricos</a></li>
+                    <li><a href="Productos.php">Samsung</a></li>
+                    <li><a href="Productos.php">Apple</a></li>
+                    <li><a href="Productos.php">Xiaomi</a></li>
+                    <li><a href="Productos.php">Motorola</a></li>
                 </ul>
             </div>
 
             <div>
                 <h4>Contacto</h4>
                 <ul>
-                    <li><a href="mailto:contacto@jatele.com">contacto@jatele.com</a></li>
+                    <li><a href="mailto:contacto@cellularcopia.com">contacto@JATELE.com</a></li>
                     <li><a href="tel:+51999999999">+51 999 999 999</a></li>
                     <li>Pucallpa - Perú</li>
                 </ul>
